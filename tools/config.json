@@ -1,0 +1,33 @@
+{
+ "n": 3722,
+ "name": "Seasons & Solstices Clock & Angle Calculator",
+ "function": "works clock math for season cycles: decimal hour, hour- and minute-hand angles and the UTC hour from your own offset (no live clock)",
+ "palette": "#84cc16",
+ "layout": "split",
+ "port": 37220,
+ "defaults": [
+  9.0,
+  30.0,
+  -3.0,
+  0.0
+ ],
+ "result": [
+  9.5,
+  285.0,
+  180.0,
+  12.5
+ ],
+ "inputs": [
+  "Hour (0-23, fixed demo: 9)",
+  "Minutes (0-59)",
+  "UTC offset (hours, east +)",
+  "Offset minutes"
+ ],
+ "outputs": [
+  "Decimal hour",
+  "Hour-hand angle (deg)",
+  "Minute-hand angle (deg)",
+  "UTC decimal hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M96 20 #84cc1650 24 24 52 24 96 #84cc1668 94 94 66 96 20Z M28 92 #84cc1648 62 70 42 92 26\" fill=\"none\" stroke=\"#84cc16\" stroke-width=\"7\"/></svg>"
+}
